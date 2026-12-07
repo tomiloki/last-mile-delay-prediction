@@ -87,8 +87,8 @@ Lo que separa este proyecto de un notebook cualquiera:
 
 ```bash
 # 1. Clonar
-git clone <url-del-repo>
-cd "Minería de Datos"
+git clone https://github.com/tomiloki/last-mile-delay-prediction.git
+cd last-mile-delay-prediction
 
 # 2. Crear entorno e instalar dependencias
 python -m venv .venv
